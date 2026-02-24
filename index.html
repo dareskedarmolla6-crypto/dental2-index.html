@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dareskedar Dental | Premium Clinic</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root{--primary:#0369a1;--secondary:#0ea5e9;--accent:#25D366;--dark:#0c4a6e;--light:#f8fafc;}
+        *{margin:0;padding:0;box-sizing:border-box;}
+        body{font-family:'Inter',sans-serif;background:var(--light);color:#1e293b;scroll-behavior:smooth;}
+        nav{background:var(--primary);padding:12px 5%;position:sticky;top:0;z-index:2000;display:flex;justify-content:space-between;align-items:center;box-shadow:0 4px 10px rgba(0,0,0,0.1);}
+        .logo{color:#fff;font-size:1.3rem;font-weight:800;display:flex;align-items:center;gap:8px;}
+        .nav-links a{color:#f8fafc;text-decoration:none;margin-left:15px;font-weight:600;font-size:0.85rem;transition:0.3s;}
+        .nav-links a:hover{color:var(--secondary);}
+        .hero{background:linear-gradient(rgba(3,105,161,0.6),rgba(3,105,161,0.6)),url('https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1500&q=80') center/cover;height:75vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:white;padding:20px;}
+        .hero h1{font-size:2.8rem;font-weight:800;text-shadow:2px 2px 8px rgba(0,0,0,0.3);}
+        .section{padding:50px 5%;max-width:1100px;margin:auto;}
+        .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;}
+        .card{background:white;border-radius:15px;overflow:hidden;box-shadow:0 8px 20px rgba(0,0,0,0.05);text-align:center;transition:0.3s;}
+        .card img{width:100%;height:180px;object-fit:cover;}
+        .form-container{background:white;padding:30px;border-radius:20px;box-shadow:0 15px 40px rgba(0,0,0,0.1);max-width:550px;margin:auto;}
+        input,select,textarea{width:100%;padding:12px;margin-bottom:10px;border-radius:8px;border:1px solid #e2e8f0;background:#f8fafc;}
+        .submit-btn{background:var(--primary);color:white;border:none;padding:15px;width:100%;border-radius:8px;font-weight:800;cursor:pointer;transition:0.3s;}
+        .submit-btn:hover{background:var(--secondary);}
+        .map-container{border-radius:15px;overflow:hidden;border:3px solid var(--primary);margin:20px 0;}
+        #wa-widget{position:fixed;bottom:20px;right:20px;z-index:9999;}
+        #wa-button{background:var(--accent);width:55px;height:55px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:white;font-size:28px;cursor:pointer;box-shadow:0 5px 15px rgba(0,0,0,0.2);}
+        #wa-chatbox{width:280px;background:white;border-radius:18px;box-shadow:0 10px 40px rgba(0,0,0,0.2);position:absolute;bottom:70px;right:0;display:none;overflow:hidden;animation:pop 0.4s ease;}
+        #wa-header{background:var(--accent);color:white;padding:12px;font-weight:bold;display:flex;align-items:center;gap:8px;}
+        #wa-body{padding:20px;text-align:center;}
+        .wave{font-size:30px;display:inline-block;animation:w 2s infinite;transform-origin:70% 70%;}
+        @keyframes w{0%,100%{transform:rotate(0deg)}20%{transform:rotate(15deg)}40%{transform:rotate(-10deg)}60%{transform:rotate(15deg)}}
+        @keyframes pop{from{opacity:0;transform:scale(0.8)}to{opacity:1;transform:scale(1)}}
+        footer{background:var(--dark);color:white;text-align:center;padding:40px 20px 100px 20px;}
+        @media(max-width:768px){.nav-links{display:none;}.hero h1{font-size:2rem;}}
+    </style>
+</head>
+<body>
+<nav>
+    <div class="logo"><i class="fas fa-tooth"></i> DARESKEDAR DENTAL</div>
+    <div class="nav-links"><a href="#home">Home</a><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+</nav>
+<section class="hero" id="home">
+    <h1>Your Smile, Our Priority</h1><p>Modern Solutions in Addis Ababa</p>
+    <a href="#contact" style="background:var(--secondary);padding:12px 25px;border-radius:25px;color:white;text-decoration:none;font-weight:700;">Book Now</a>
+</section>
+<section class="section" id="services">
+    <div class="grid">
+        <div class="card"><img src="https://images.unsplash.com/photo-1593054941653-7313063f9154?w=400" alt="S1"><div style="padding:15px"><h3>Whitening</h3><p>Starting $50</p></div></div>
+        <div class="card"><img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=400" alt="S2"><div style="padding:15px"><h3>Implants</h3><p>Expert Care</p></div></div>
+        <div class="card"><img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=400" alt="S3"><div style="padding:15px"><h3>Checkup</h3><p>Modern Lab</p></div></div>
+    </div>
+</section>
+<section class="section" id="about">
+    <h2 style="text-align:center;margin-bottom:15px">Our Location</h2>
+    <div class="map-container"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3940.508579896!2d38.789!3d9.00!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x164b85cef5ef402d%3A0x84e204239e025f1c!2sBole%2C%20Addis%20Ababa!5e0!3m2!1sen!2set!4v1700000000000" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe></div>
+</section>
+<section class="section" id="contact" style="background:#f1f5f9;border-radius:30px">
+    <div class="form-container">
+        <h2 style="text-align:center;margin-bottom:20px">Appointment</h2>
+        <form action="https://formspree.io/f/mwvnlwjg" method="POST">
+            <input type="text" name="n" placeholder="Full Name" required><input type="tel" name="p" placeholder="Phone" required>
+            <select name="s"><option>Whitening</option><option>Checkup</option></select>
+            <textarea name="m" rows="3" placeholder="Message"></textarea><button type="submit" class="submit-btn">SUBMIT</button>
+        </form>
+    </div>
+</section>
+<footer><p><b>Dareskedar Dental Clinic</b></p><p>Bole Road, Addis Ababa | +251 918 58 66 32</p></footer>
+<div id="wa-widget">
+    <div id="wa-chatbox"><div id="wa-header"><i class="fab fa-whatsapp"></i> Support</div><div id="wa-body"><div class="wave">👋</div><p>እንኳን ደህና መጡ!<br>እንዴት እንርዳዎት?</p><button onclick="window.open('https://wa.me/251918586632')" style="background:var(--accent);color:white;border:none;padding:10px;width:100%;border-radius:20px;cursor:pointer;font-weight:bold;margin-top:10px">Chat Now</button></div></div>
+    <div id="wa-button" onclick="t()"><i class="fab fa-whatsapp"></i></div>
+</div>
+<script>
+    function t(){var b=document.getElementById("wa-chatbox");b.style.display=b.style.display==="block"?"none":"block";}
+    setTimeout(()=>{document.getElementById("wa-chatbox").style.display="block";},3000);
+</script>
+</body>
+</html>
